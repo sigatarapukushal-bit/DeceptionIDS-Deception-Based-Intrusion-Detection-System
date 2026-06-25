@@ -1,0 +1,38 @@
+# ===== Secrets & Credentials =====
+.env
+*.pem
+*.key
+
+# ===== Database =====
+deception_ids.db
+*.db
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+
+# ===== IDE & OS =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs =====
+*.log
+
+# ===== Generated files (recreated via setup_assets.py) =====
+honeypot_vault/admin_credentials.xlsx
+static/pixel.png
